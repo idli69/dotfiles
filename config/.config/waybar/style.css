@@ -1,0 +1,93 @@
+* {
+  font-family: "Maple Mono NF";
+  font-size: 16px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: none;
+  padding: 0;
+  margin: 0;
+}
+
+window#waybar {
+  background-color: rgba(37, 37, 40, 0.99);
+  color: #d8d5ce;
+  border-radius: 6px;
+}
+
+.modules-left,
+.modules-right {
+  padding: 0 8px;
+}
+
+#workspaces button {
+  padding: 0 7px;
+  min-width: 16px;
+  color: #a89984;
+  background-color: transparent;
+  border-radius: 4px;
+  transition: color 120ms ease, background-color 120ms ease;
+}
+
+#workspaces button.empty {
+  color: #6f6a62;
+}
+
+#workspaces button.active {
+  color: #d8d5ce;
+  background-color: rgba(156, 157, 139, 0.18);
+  font-weight: bold;
+}
+
+#workspaces button.urgent {
+  color: #c0836c;
+}
+
+#workspaces button:hover {
+  color: #d8d5ce;
+}
+
+#network,
+#bluetooth,
+#wireplumber,
+#backlight,
+#battery {
+  padding: 0 8px;
+  color: #a9a17a;
+  transition: color 120ms ease;
+}
+
+#network:hover,
+#bluetooth:hover,
+#wireplumber:hover,
+#backlight:hover,
+#battery:hover {
+  color: #d8d5ce;
+}
+
+#clock {
+  padding: 0 8px;
+  color: #d8d5ce;
+  transition: color 120ms ease;
+}
+
+#bluetooth.connected,
+#battery.charging,
+#battery.full {
+  color: #9c9d8b;
+}
+
+#bluetooth.off,
+#bluetooth.disabled,
+#bluetooth.no-controller {
+  color: #6f6a62;
+}
+
+#network.disconnected,
+#network.disabled,
+#wireplumber.muted,
+#battery.warning,
+#battery.critical {
+  color: #c0836c;
+}

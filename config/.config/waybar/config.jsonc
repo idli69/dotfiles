@@ -1,0 +1,119 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "margin-top": 4,
+  "margin-left": 6,
+  "margin-right": 6,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["network", "bluetooth", "wireplumber", "backlight", "battery"],
+
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "format-icons": {
+      "1": "󰅩",
+      "2": "󰖟",
+      "3": "󰐊",
+      "4": "󰭹",
+      "5": "󰕰"
+    },
+    "on-click": "activate",
+    "sort-by": "number",
+    "all-outputs": false,
+    "show-special": false,
+    "tooltip": false
+  },
+
+  "clock": {
+    "interval": 1,
+    "format": "{:%H:%M}",
+    "tooltip-format": "{:%A %d %B %Y}"
+  },
+
+  "network": {
+    "format-wifi": "{icon} {signalStrength}%",
+    "format-ethernet": "{icon} {ifname}",
+    "format-linked": "{icon} {ifname}",
+    "format-disconnected": "{icon}",
+    "format-disabled": "{icon}",
+    "format-icons": {
+      "wifi": ["󰤟", "󰤢", "󰤥", "󰤨"],
+      "ethernet": "󰈀",
+      "linked": "󰈀",
+      "disconnected": "󰖪",
+      "disabled": "󰖪"
+    },
+    "interval": 5,
+    "tooltip-format-wifi": "{essid}\n{ifname} · {signalStrength}% · {ipaddr}",
+    "tooltip-format-ethernet": "{ifname}\n{ipaddr}",
+    "tooltip-format-linked": "{ifname}\nno ip",
+    "tooltip-format-disconnected": "{ifname}\ndisconnected",
+    "tooltip-format-disabled": "wifi disabled",
+    "on-click": "kitty --class nmtui -o font_size=12 -e nmtui"
+  },
+
+  "bluetooth": {
+    "format": "{icon}",
+    "format-connected": "{icon} {num_connections}",
+    "format-on": "{icon}",
+    "format-off": "{icon}",
+    "format-disabled": "{icon}",
+    "format-no-controller": "{icon}",
+    "format-icons": {
+      "connected": "󰂯",
+      "on": "󰂯",
+      "off": "󰂲",
+      "disabled": "󰂲",
+      "no-controller": "󰂲"
+    },
+    "tooltip-format-connected": "{controller_alias}\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "tooltip-format-on": "{controller_alias}",
+    "tooltip-format-off": "{controller_alias}\noff",
+    "tooltip-format-disabled": "bluetooth disabled",
+    "tooltip-format-no-controller": "no controller",
+    "on-click": "kitty --class bluetui -o font_size=12 -e bluetui"
+  },
+
+  "wireplumber": {
+    "format": "{icon} {volume}%",
+    "format-icons": {
+      "default": ["󰕿", "󰖀", "󰕾"],
+      "default-muted": "󰖁"
+    },
+    "tooltip-format": "{node_name}\n{volume}%",
+    "on-click": "kitty --class wiremix -o font_size=12 -e wiremix",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    "scroll-step": 5,
+    "max-volume": 100
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon} {percent}%",
+    "format-icons": ["󰃞", "󰃠"],
+    "tooltip-format": "intel_backlight\n{percent}%",
+    "on-click": "brightnessctl -d intel_backlight set 100%",
+    "scroll-step": 5
+  },
+
+  "battery": {
+    "bat": "BAT0",
+    "adapter": "AC0",
+    "interval": 30,
+    "states": {
+      "warning": 25,
+      "critical": 10
+    },
+    "format": "{icon} {capacity}%",
+    "format-icons": {
+      "charging": ["󰂆", "󰂈", "󰂉", "󰂊", "󰂅"],
+      "discharging": ["󰁻", "󰁽", "󰁿", "󰂁", "󰁹"],
+      "not-charging": ["󰁻", "󰁽", "󰁿", "󰂁", "󰁹"],
+      "full": "󰁹",
+      "default": ["󰁻", "󰁽", "󰁿", "󰂁", "󰁹"]
+    },
+    "tooltip-format": "BAT0\n{capacity}% · {timeTo}"
+  }
+}

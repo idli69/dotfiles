@@ -1,0 +1,10 @@
+-- autostart for the hyprland session
+hl.on("hyprland.start", function()
+    hl.exec_cmd('swaybg -i "$HOME/.config/hypr/wallpaper.png" -m fill')
+    hl.exec_cmd("waybar")
+    hl.exec_cmd("mako")
+    hl.exec_cmd("hypridle")
+    hl.exec_cmd('test -x /usr/lib/polkit-kde-authentication-agent-1 && /usr/lib/polkit-kde-authentication-agent-1')
+    hl.exec_cmd("wl-paste --type text --watch cliphist store")
+    hl.exec_cmd("wl-paste --type image --watch cliphist store")
+end)

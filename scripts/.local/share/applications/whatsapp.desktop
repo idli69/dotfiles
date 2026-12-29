@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Name=WhatsApp Web
+Exec=chromium --profile-directory=Default --app=https://web.whatsapp.com/
+Icon=whatsapp
+StartupWMClass=chrome-web.whatsapp.com__-Default
+Categories=Network;InstantMessaging;

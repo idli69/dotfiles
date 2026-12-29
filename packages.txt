@@ -1,0 +1,65 @@
+# desktop
+hyprland
+swaybg
+waybar
+mako
+hyprlock
+hypridle
+sddm
+kitty
+fuzzel
+zathura
+zathura-pdf-mupdf
+yazi
+thunar
+chromium
+librewolf
+zed
+telegram-desktop
+swappy
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+polkit-kde-agent
+gtk4
+
+# screenshots and clipboard
+grim
+slurp
+wl-clipboard
+cliphist
+
+# audio, network, bluetooth
+pipewire
+pipewire-pulse
+wireplumber
+wiremix
+brightnessctl
+playerctl
+libnotify
+networkmanager
+bluez
+bluez-utils
+bluetui
+
+# shell and cli tools
+fish
+less
+neovim
+stow
+ripgrep
+fzf
+fd
+zoxide
+eza
+
+# fonts, icons and theme
+adwaita-fonts
+papirus-icon-theme
+ttf-nerd-fonts-symbols
+
+# aur
+apple_cursor
+relic-vague-gtk-theme
+maplemono-nf
+freetube-bin
