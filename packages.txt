@@ -10,6 +10,8 @@ kitty
 fuzzel
 okular
 xournalpp
+qrencode
+python-evdev
 yazi
 thunar
 chromium

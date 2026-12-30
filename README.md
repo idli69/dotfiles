@@ -22,6 +22,9 @@ minimal warm arch + hyprland lua setup for asus e210ma (1366x768).
 
 `kitty`, floating tools (`bluetui`, `wiremix`, `nmtui`), file pickers, dialogs, polkit, `swappy`, `fuzzel`, and empty-class popups stay on the current workspace.
 
+`SUPER+SHIFT+P` toggles the phone touchpad and shows a QR code on the current workspace; scan it on the same wifi.
+It needs `/dev/uinput` access and `8123/tcp` allowed on `wlan0` only; the token is kept in `~/.local/state/hyprpad/token`.
+
 ## keys
 
 | keys | action |
@@ -32,6 +35,7 @@ minimal warm arch + hyprland lua setup for asus e210ma (1366x768).
 | `SUPER+Z` / `E` / `N` | okular / yazi / notes |
 | `SUPER+V` | clipboard history |
 | `SUPER+P` | power menu |
+| `SUPER+SHIFT+P` | phone touchpad + QR |
 | `SUPER+S` | study mode |
 | `SUPER+SHIFT+L` | lock screen |
 | `SUPER+1..0` / `SHIFT+1..0` | switch / move workspace |

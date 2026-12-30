@@ -102,6 +102,22 @@ for item in gtk.css gtk-dark.css assets; do
     ln -s "$src" "$dst"
 done
 
+hyprpad_dir="${XDG_DATA_HOME:-$HOME/.local/share}/hyprpad"
+hyprpad_url="https://github.com/harbefas/hyprpad.git"
+hyprpad_commit="2e355d8cc532574c3fd28479e59958767a6e9365"
+if [[ ! -d "$hyprpad_dir/.git" ]]; then
+    mkdir -p "$(dirname "$hyprpad_dir")"
+    git init -q "$hyprpad_dir"
+    git -C "$hyprpad_dir" remote add origin "$hyprpad_url"
+fi
+if ! git -C "$hyprpad_dir" cat-file -e "$hyprpad_commit^{commit}" 2>/dev/null; then
+    git -C "$hyprpad_dir" fetch --depth 1 origin "$hyprpad_commit" 2>/dev/null ||
+        git -C "$hyprpad_dir" fetch origin
+fi
+git -C "$hyprpad_dir" checkout -q --detach --force "$hyprpad_commit"
+git -C "$hyprpad_dir" apply "$repo/patches/hyprpad-shortcuts.patch"
+printf 'hyprpad ready at %s\n' "$hyprpad_dir"
+
 bashrc="$HOME/.bashrc"
 if ! grep -qF '.local/bin' "$bashrc" 2>/dev/null; then
     printf '\nexport PATH="$HOME/.local/bin:$PATH"\n' >> "$bashrc"
