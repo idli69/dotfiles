@@ -29,7 +29,7 @@ minimal warm arch + hyprland lua setup for asus e210ma (1366x768).
 | `SUPER+Return` | kitty |
 | `SUPER+Space` | fuzzel |
 | `SUPER+Q` / `T` / `F` | close / float / fullscreen |
-| `SUPER+Z` / `E` / `N` | zathura / yazi / notes |
+| `SUPER+Z` / `E` / `N` | okular / yazi / notes |
 | `SUPER+V` | clipboard history |
 | `SUPER+P` | power menu |
 | `SUPER+S` | study mode |

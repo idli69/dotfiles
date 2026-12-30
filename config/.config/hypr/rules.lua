@@ -52,7 +52,7 @@ local workspaces = {
 local stay = {
     "kitty", "bluetui", "wiremix", "nmtui",
     "xdg-desktop-portal-gtk", "org.kde.polkit-kde-authentication-agent-1",
-    "swappy", "fuzzel",
+    "swappy", "fuzzel", "org.kde.okular",
 }
 
 local function regex(list, empty)

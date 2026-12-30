@@ -23,7 +23,7 @@ end
 -- apps and window actions
 exec(super .. " + Return", "kitty", "Terminal")
 exec(super .. " + Space", "fuzzel", "Application launcher")
-exec(super .. " + Z", "zathura", "Open Zathura")
+exec(super .. " + Z", "okular", "Open Okular")
 exec(super .. " + E", "kitty -e yazi", "Open Yazi in terminal")
 exec(super .. " + N", 'mkdir -p "$HOME/Notes" && kitty -e nvim "$HOME/Notes/index.md"', "Open Notes")
 exec(super .. " + V", '"$HOME/.local/bin/clipboard.sh"', "Clipboard history")

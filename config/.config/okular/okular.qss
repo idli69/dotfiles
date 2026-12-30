@@ -1,0 +1,94 @@
+* {
+    selection-background-color: #9c9d8b;
+    selection-color: #141415;
+}
+QMainWindow, QDialog {
+    background: #141415;
+    color: #d8d5ce;
+}
+QMenuBar, QToolBar, QStatusBar {
+    background: #141415;
+    color: #d8d5ce;
+    border: none;
+}
+QMenuBar::item {
+    background: transparent;
+    color: #d8d5ce;
+}
+QMenuBar::item:selected, QToolBar QToolButton:hover, QToolButton:hover {
+    background: #2c2a27;
+    color: #d8d5ce;
+}
+QToolButton {
+    background: transparent;
+    color: #d8d5ce;
+    border: none;
+    border-radius: 3px;
+    padding: 2px;
+}
+QToolButton:checked {
+    background: #3a3836;
+}
+QMenu {
+    background: #1c1c1e;
+    color: #d8d5ce;
+    border: 1px solid #3a3836;
+}
+QMenu::item:selected {
+    background: #9c9d8b;
+    color: #141415;
+}
+QTreeView, QListView, QTextEdit, QLineEdit, QComboBox, QAbstractScrollArea {
+    background: #1c1c1e;
+    color: #d8d5ce;
+    border: 1px solid #2c2a27;
+}
+QTreeView::item:selected, QListView::item:selected {
+    background: #9c9d8b;
+    color: #141415;
+}
+QLineEdit {
+    padding: 2px;
+}
+QPushButton {
+    background: #252528;
+    color: #d8d5ce;
+    border: 1px solid #3a3836;
+    border-radius: 3px;
+    padding: 3px 8px;
+}
+QPushButton:hover {
+    background: #2c2a27;
+}
+QPushButton:default {
+    background: #3a3836;
+}
+QScrollBar:vertical {
+    background: #141415;
+    width: 10px;
+}
+QScrollBar::handle:vertical {
+    background: #3a3836;
+    border-radius: 5px;
+    min-height: 20px;
+}
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0px;
+    height: 0px;
+}
+QTabBar::tab {
+    background: #141415;
+    color: #d8d5ce;
+    padding: 4px 8px;
+}
+QTabBar::tab:selected {
+    background: #1c1c1e;
+}
+QLabel {
+    color: #d8d5ce;
+}
+QToolTip {
+    background: #1c1c1e;
+    color: #d8d5ce;
+    border: 1px solid #3a3836;
+}

@@ -8,8 +8,8 @@ hypridle
 sddm
 kitty
 fuzzel
-zathura
-zathura-pdf-mupdf
+okular
+xournalpp
 yazi
 thunar
 chromium

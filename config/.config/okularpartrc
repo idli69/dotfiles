@@ -1,0 +1,20 @@
+[Dlg Accessibility]
+RecolorBackground=20,20,21
+RecolorForeground=216,213,206
+
+[Document]
+ChangeColors=true
+PaperColor=20,20,21
+RenderMode=Recolor
+
+[Main View]
+ShowBottomBar=false
+
+[PageView]
+BackgroundColor=20,20,21
+UseCustomBackgroundColor=true
+ViewContinuous=true
+ViewMode=Single
+
+[Zoom]
+ZoomMode=1
