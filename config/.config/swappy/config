@@ -1,4 +1,3 @@
-# swappy - floating annotator; hyprland adds the 6px radius and sage border
 [Default]
 save_dir=$HOME/Pictures/Screenshots
 save_filename_format=screenshot-%Y-%m-%d_%H-%M-%S.png

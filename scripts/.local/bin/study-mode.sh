@@ -1,6 +1,4 @@
 #!/usr/bin/env bash
-# toggle distraction-free study mode: no gaps, monocle, hidden bar, DND.
-# saves the previous state so toggling again restores exactly what changed.
 set -euo pipefail
 
 state_dir="${XDG_RUNTIME_DIR:-/tmp}/study-mode-$(id -u)"
@@ -58,7 +56,7 @@ enter_study_mode() {
 
 exit_study_mode() {
     local gaps_in gaps_out layout waybar dnd
-    # state file is written only by this script in the line format below.
+    # only this script writes the state file
     source "$state_file"
 
     [[ -n "${gaps_in:-}" && -n "${gaps_out:-}" && -n "${layout:-}" ]] ||

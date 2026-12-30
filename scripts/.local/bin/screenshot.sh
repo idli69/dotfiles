@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# region: slurp -> grim -> swappy (ctrl+c copies, ctrl+s saves, esc quits).
-# full: capture whole screen, save to ~/Pictures/Screenshots and copy.
+# swappy: ctrl+c copies, ctrl+s saves, esc quits.
 set -euo pipefail
 
 mode="${1:-region}"

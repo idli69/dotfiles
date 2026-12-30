@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# power menu with fuzzel
 choice="$(printf '%s\n' lock sleep logout reboot off | fuzzel --dmenu --prompt 'power ❯ ')" || exit 0
 
 case "$choice" in

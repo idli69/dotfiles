@@ -1,4 +1,3 @@
--- autostart for the hyprland session
 hl.on("hyprland.start", function()
     hl.exec_cmd('swaybg -i "$HOME/.config/hypr/wallpaper.png" -m fill')
     hl.exec_cmd("waybar")

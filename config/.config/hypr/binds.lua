@@ -1,5 +1,3 @@
--- keybinds: SUPER for apps/window actions, ALT for vim-like movement.
-
 local super = "SUPER"
 local alt = "ALT"
 
@@ -20,7 +18,6 @@ local function bind_direction(prefix, swap_prefix, key, dir)
     bind(swap_prefix .. key, hl.dsp.window.swap({ direction = dir }), "Swap window " .. dir)
 end
 
--- apps and window actions
 exec(super .. " + Return", "kitty", "Terminal")
 exec(super .. " + Space", "fuzzel", "Application launcher")
 exec(super .. " + Z", "okular", "Open Okular")
@@ -42,7 +39,6 @@ for i = 1, 10 do
     bind(super .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }), "Move window to workspace " .. i)
 end
 
--- vim-style movement with ALT, arrow keys with SUPER
 for key, dir in pairs({ h = "left", j = "down", k = "up", l = "right" }) do
     bind_direction(alt .. " + ", alt .. " + SHIFT + ", key, dir)
 end
@@ -50,7 +46,6 @@ for key, dir in pairs({ left = "left", right = "right", up = "up", down = "down"
     bind_direction(super .. " + ", super .. " + SHIFT + ", key, dir)
 end
 
--- master layout and focus cycling
 bind(super .. " + bracketleft", hl.dsp.layout("mfact -0.05"), "Decrease master ratio", { repeating = true })
 bind(super .. " + bracketright", hl.dsp.layout("mfact +0.05"), "Increase master ratio", { repeating = true })
 bind(alt .. " + m", hl.dsp.layout("focusmaster auto"), "Focus master window")
@@ -58,15 +53,12 @@ bind(alt .. " + SHIFT + m", hl.dsp.layout("swapwithmaster auto"), "Swap with mas
 bind(alt .. " + Tab", hl.dsp.window.cycle_next(), "Next window")
 bind(alt .. " + SHIFT + Tab", hl.dsp.window.cycle_next({ next = false }), "Previous window")
 
--- move/resize floating windows with mouse
 bind(super .. " + mouse:272", hl.dsp.window.drag(), "Move floating window", { mouse = true })
 bind(super .. " + mouse:273", hl.dsp.window.resize(), "Resize floating window", { mouse = true })
 
--- screenshots
 exec("Print", '"$HOME/.local/bin/screenshot.sh" region', "Screenshot region")
 exec("SHIFT + Print", '"$HOME/.local/bin/screenshot.sh" full', "Screenshot full screen")
 
--- media and brightness keys
 local locked = { locked = true }
 local repeat_opts = { locked = true, repeating = true }
 exec("XF86AudioRaiseVolume", "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+", "Volume up", repeat_opts)

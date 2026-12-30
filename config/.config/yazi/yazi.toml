@@ -1,4 +1,3 @@
-# yazi - minimal file manager settings (rest comes from yazi defaults)
 [mgr]
 ratio = [1, 4, 3]
 sort_by = "alphabetical"

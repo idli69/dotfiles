@@ -1,4 +1,3 @@
 #!/usr/bin/env bash
-# run okular with the warm dark palette
 export QT_QPA_PLATFORMTHEME=gtk3
 exec /usr/bin/okular -stylesheet "$HOME/.config/okular/okular.qss" "$@"

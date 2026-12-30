@@ -1,5 +1,3 @@
--- hyprland 0.57 lua config for asus e210ma (1366x768, 4gb ram)
-
 hl.env("XCURSOR_THEME", "macOS")
 hl.env("HYPRCURSOR_THEME", "macOS")
 hl.env("XCURSOR_SIZE", "28")
@@ -55,7 +53,6 @@ hl.config({
     },
 })
 
--- curves: gentle spring for movement, quick ease-out for fades/popin
 hl.curve("gentle", { type = "spring", mass = 1, stiffness = 210, damping = 27 })
 hl.curve("quick", { type = "bezier", points = { {0.18, 0.89}, {0.32, 1} } })
 

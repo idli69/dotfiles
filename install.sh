@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# install packages, link dotfiles, set gtk prefs and install the sddm theme
 set -euo pipefail
 
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

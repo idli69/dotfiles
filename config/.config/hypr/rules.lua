@@ -1,5 +1,3 @@
--- window and workspace rules
-
 -- keep apps from fighting hyprland's tiling for maximize requests
 hl.window_rule({
     name = "suppress-maximize",
@@ -7,7 +5,6 @@ hl.window_rule({
     suppress_event = "maximize",
 })
 
--- floating tui helpers, 70% of the screen
 hl.window_rule({
     name = "float-tui",
     match = { class = "^(bluetui|wiremix|nmtui)$" },
@@ -16,7 +13,6 @@ hl.window_rule({
     size = { "monitor_w * 0.7", "monitor_h * 0.7" },
 })
 
--- file pickers
 hl.window_rule({
     name = "float-picker",
     match = { class = "^xdg-desktop-portal-gtk$" },
@@ -24,7 +20,6 @@ hl.window_rule({
     center = true,
 })
 
--- thunar progress and confirm dialogs
 hl.window_rule({
     name = "float-thunar-dialog",
     match = { class = "^thunar$", title = "^(File Operation Progress|Confirm to replace files|Attention)$" },
@@ -32,7 +27,6 @@ hl.window_rule({
     center = true,
 })
 
--- screenshot annotator
 hl.window_rule({
     name = "swappy-float",
     match = { class = "^swappy$" },

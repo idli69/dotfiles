@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# pick a cliphist entry with fuzzel and restore it to the clipboard.
 set -euo pipefail
 
 selection="$(cliphist list | fuzzel --dmenu --prompt 'clip ❯ ')" || exit 0
