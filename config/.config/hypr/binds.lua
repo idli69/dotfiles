@@ -29,7 +29,6 @@ exec(super .. " + N", 'mkdir -p "$HOME/Notes" && kitty -e nvim "$HOME/Notes/inde
 exec(super .. " + V", '"$HOME/.local/bin/clipboard.sh"', "Clipboard history")
 exec(super .. " + P", '"$HOME/.local/bin/power.sh"', "Power menu")
 exec(super .. " + S", '"$HOME/.local/bin/study-mode.sh"', "Toggle study mode")
-exec(super .. " + SHIFT + P", '"$HOME/.local/bin/touchpad.sh"', "Toggle phone touchpad")
 exec(super .. " + SHIFT + L", "pidof hyprlock >/dev/null || hyprlock", "Lock screen")
 
 bind(super .. " + Q", hl.dsp.window.close(), "Close window")

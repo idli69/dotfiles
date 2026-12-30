@@ -40,15 +40,6 @@ hl.window_rule({
     center = true,
 })
 
--- phone touchpad QR code
-hl.window_rule({
-    name = "hyprpad-qr",
-    match = { class = "^hyprpad-qr$" },
-    float = true,
-    center = true,
-    size = { "monitor_w * 0.38", "monitor_h * 0.68" },
-})
-
 -- purpose workspaces: class names checked with hyprctl clients
 local workspaces = {
     [1] = { "neovide", "dev.zed.Zed" },
@@ -61,7 +52,7 @@ local workspaces = {
 local stay = {
     "kitty", "bluetui", "wiremix", "nmtui",
     "xdg-desktop-portal-gtk", "org.kde.polkit-kde-authentication-agent-1",
-    "swappy", "fuzzel", "org.kde.okular", "hyprpad-qr",
+    "swappy", "fuzzel", "org.kde.okular",
 }
 
 local function regex(list, empty)
